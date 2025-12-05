@@ -16,4 +16,4 @@ Khanjan Jyoti Sandilya
 ## 🚀 News
 **05 Dec 2025** – Qualified for **VBYLD 2026 State-Level Championship** (Stage-III)  
 Ministry of Youth Affairs & Sports, Govt. of India  
-[Official Result](https://mybharat.gov.in/pages/vbyld_check_results)
+[Official Result](https://mybharat.gov.in/pages/vbyld_2026)
