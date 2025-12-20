@@ -19,6 +19,6 @@ Ministry of Youth Affairs & Sports, Govt. of India
 [Official Result](https://mybharat.gov.in/pages/vbyld_2026)
 
 ## 🏆 National Finalist – VBYLD 2026
-Qualified among **Top 3** in Assam (Innovation with Tradition Theme)  
+**20 dec 2025** - Qualified among **Top 3** in Assam (Innovation with Tradition Theme)  
 **Ministry of Youth Affairs & Sports, Govt. of India**
 
